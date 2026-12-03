@@ -1,1 +1,30 @@
-node_modules
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Environment
+.env
+.env.*
+
+# Database dan data pengguna
+*.db
+*.sqlite
+*.sqlite3
+uploads/
+dataset/
+data/
+
+# Logs
+*.log
+
+# Editor
+.vscode/
+.idea/
